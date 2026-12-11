@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Makes the page scale correctly on phones -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="card">
+    <h1>Get in Touch</h1>
+    <p class="subtitle">Fill in the form and we will reply soon.</p>
+
+    <!-- novalidate turns off the browser's own checks so our JavaScript does the validation -->
+    <form id="contactForm" novalidate>
+
+      <div class="field">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="e.g. Ravi Kumar" autocomplete="name">
+        <small class="error" id="nameError"></small>
+      </div>
+
+      <div class="field">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email">
+        <small class="error" id="emailError"></small>
+      </div>
+
+      <div class="field">
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" autocomplete="tel">
+        <small class="error" id="phoneError"></small>
+      </div>
+
+      <div class="field">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Write your message here (at least 10 characters)"></textarea>
+        <div class="message-footer">
+          <small class="error" id="messageError"></small>
+          <small class="counter" id="counter">0 / 300</small>
+        </div>
+      </div>
+
+      <button type="submit">Send Message</button>
+
+      <p class="success" id="successMsg" hidden>Thank you! Your message was sent successfully.</p>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

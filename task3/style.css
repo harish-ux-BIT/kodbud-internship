@@ -1,0 +1,210 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #202124;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+    font-size: 13px;
+}
+
+.nav-left,
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+a {
+    text-decoration: none;
+    color: #202124;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.apps {
+    font-size: 25px;
+    cursor: pointer;
+    color: #5f6368;
+}
+
+.sign-in {
+    background: #0b57d0;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 10px 25px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* Main Content */
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 125px;
+}
+
+/* Google Logo */
+.logo {
+    font-size: 92px;
+    font-weight: 500;
+    letter-spacing: -5px;
+    margin-bottom: 27px;
+    font-family: Arial, sans-serif;
+}
+
+.blue {
+    color: #4285f4;
+}
+
+.red {
+    color: #ea4335;
+}
+
+.yellow {
+    color: #fbbc05;
+}
+
+.green {
+    color: #34a853;
+}
+
+/* Search Bar */
+.search-container {
+    width: 580px;
+    height: 46px;
+    border: 1px solid #dfe1e5;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    padding: 0 15px;
+    gap: 12px;
+}
+
+.search-container:hover {
+    box-shadow: 0 1px 6px rgba(32, 33, 36, 0.28);
+    border-color: transparent;
+}
+
+.search-box {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 16px;
+}
+
+.search-icon {
+    font-size: 23px;
+    color: #9aa0a6;
+}
+
+.mic,
+.lens {
+    cursor: pointer;
+    font-size: 17px;
+}
+
+/* Buttons */
+.buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.buttons button {
+    background: #f8f9fa;
+    border: 1px solid #f8f9fa;
+    border-radius: 4px;
+    padding: 10px 18px;
+    font-size: 14px;
+    color: #3c4043;
+    cursor: pointer;
+}
+
+.buttons button:hover {
+    border: 1px solid #dadce0;
+    box-shadow: 0 1px 1px rgba(0,0,0,0.1);
+}
+
+/* Languages */
+.languages {
+    margin-top: 30px;
+    font-size: 13px;
+}
+
+.languages a {
+    color: #1a0dab;
+    margin-left: 8px;
+}
+
+/* Footer */
+footer {
+    background: #f2f2f2;
+    font-size: 14px;
+    color: #70757a;
+}
+
+.country {
+    padding: 15px 30px;
+    border-bottom: 1px solid #dadce0;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+}
+
+.footer-links div {
+    display: flex;
+    gap: 25px;
+}
+
+.footer-links a {
+    color: #70757a;
+}
+
+/* Responsive Design */
+@media (max-width: 650px) {
+    main {
+        padding: 100px 20px 30px;
+    }
+
+    .logo {
+        font-size: 70px;
+    }
+
+    .search-container {
+        width: 100%;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+    }
+
+    .languages {
+        text-align: center;
+        line-height: 2;
+    }
+}

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Why Responsive Design Matters - The Code Journal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1><a href="index.html">The Code Journal</a></h1>
+    <p>Notes and tips for new web developers</p>
+  </header>
+  <main class="post-page">
+    <article>
+      <span class="tag">Design</span>
+      <h2>Why Responsive Design Matters</h2>
+      <p class="meta">By <strong>Priya Reddy</strong> &middot; <time datetime="2026-11-05">November 5, 2026</time></p>
+      <p>Many people now browse the web on their phones. If a website only looks good on a large monitor, those visitors will struggle to read it and often leave. Responsive design solves this by making one page adapt to any screen.</p>
+      <h3>The viewport tag</h3>
+      <p>The first step is one line in the head of your HTML, the viewport meta tag. Without it, phones show a tiny zoomed-out version of your page.</p>
+      <h3>Three tools you need</h3>
+      <ul>
+        <li><strong>Flexbox</strong> arranges items in a row or column and handles spacing.</li>
+        <li><strong>CSS Grid</strong> builds layouts with rows and columns, such as a photo gallery.</li>
+        <li><strong>Media queries</strong> change your styles at certain screen widths, for example from 3 columns to 1.</li>
+      </ul>
+      <h3>How to test</h3>
+      <p>Open your page in the browser, press F12, and click the device toggle icon. Make the screen narrower and watch how your layout reacts. Fix anything that overflows or becomes hard to read.</p>
+      <a href="index.html" class="back-link">&larr; Back to all posts</a>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; 2026 The Code Journal. Built with HTML and CSS.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,153 @@
+/* ---------- Reset and base ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #1f3a5f, #3b6ea5);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+  color: #222;
+}
+
+/* ---------- Card ---------- */
+.card {
+  width: 100%;
+  max-width: 480px;
+  background: #fff;
+  padding: 34px 30px;
+  border-radius: 14px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+  animation: slideUp 0.6s ease;
+}
+
+h1 {
+  font-size: 1.8rem;
+  color: #1f3a5f;
+}
+
+.subtitle {
+  color: #666;
+  margin: 6px 0 24px;
+}
+
+/* ---------- Form fields ---------- */
+.field {
+  margin-bottom: 18px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  font-size: 0.92rem;
+  margin-bottom: 6px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 11px 13px;
+  font-size: 1rem;
+  font-family: inherit;
+  border: 2px solid #d5dbe3;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+textarea {
+  resize: vertical;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #3b6ea5;
+  box-shadow: 0 0 0 3px rgba(59, 110, 165, 0.2);
+}
+
+/* Classes added by JavaScript */
+input.invalid,
+textarea.invalid {
+  border-color: #d93025;
+}
+
+input.valid,
+textarea.valid {
+  border-color: #1e8e3e;
+}
+
+/* ---------- Error and counter text ---------- */
+.error {
+  display: block;
+  min-height: 18px;       /* keeps spacing steady when no error shows */
+  margin-top: 5px;
+  font-size: 0.82rem;
+  color: #d93025;
+}
+
+.message-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.counter {
+  margin-top: 5px;
+  font-size: 0.82rem;
+  color: #777;
+  white-space: nowrap;
+}
+
+/* ---------- Button ---------- */
+button {
+  width: 100%;
+  padding: 13px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+  background: #1f3a5f;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.15s;
+}
+
+button:hover {
+  background: #2c5282;
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+/* ---------- Success message ---------- */
+.success {
+  margin-top: 16px;
+  padding: 12px;
+  text-align: center;
+  color: #1e6b34;
+  background: #e6f4ea;
+  border-radius: 8px;
+  font-weight: 600;
+  animation: slideUp 0.4s ease;
+}
+
+/* ---------- Animation ---------- */
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(18px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------- Small screens ---------- */
+@media (max-width: 480px) {
+  .card {
+    padding: 26px 20px;
+  }
+}
