@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Makes the page scale correctly on phones -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vanga Harishkumargoud | Web Developer</title>
+  <meta name="description" content="Portfolio of Vanga Harishkumargoud, web development intern.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== Navigation ===== -->
+  <header class="navbar">
+    <a href="#home" class="brand">Harish<span>.</span></a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== Hero / About ===== -->
+    <section id="home" class="hero">
+      <!--
+        PICTURE: this circle shows your initials for now.
+        To use your photo, delete the <div class="avatar"> line and put this in its place:
+        <img src="photo.jpg" alt="Photo of Harish" class="avatar-img">
+        (save your photo as photo.jpg in this folder)
+      -->
+      <div class="avatar" aria-label="Profile picture placeholder">VH</div>
+
+      <div class="hero-text">
+        <p class="hello">Hello, I'm</p>
+        <h1>Vanga Harishkumargoud</h1>
+        <p class="role">Web Development Intern</p>
+        <p class="bio" id="about">
+          I am learning to build clean, responsive websites with HTML, CSS and JavaScript.
+          I am currently doing a web development internship at Kodbud, where I am
+          building projects like an image gallery, a blog, a validated contact form and more.
+          I enjoy turning ideas into pages that look good on every screen.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn primary">View My Projects</a>
+          <a href="#contact" class="btn outline">Contact Me</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Education ===== -->
+    <section id="education" class="section">
+      <h2 class="section-title">Education</h2>
+      <div class="timeline">
+
+        <!-- Replace the text in these cards with your own details -->
+        <article class="edu-card">
+          <span class="year">20XX - 20XX</span>
+          <h3>Your Degree Name</h3>
+          <p>Your College / University Name</p>
+        </article>
+
+        <article class="edu-card">
+          <span class="year">20XX - 20XX</span>
+          <h3>Intermediate / Diploma</h3>
+          <p>Your College Name</p>
+        </article>
+
+        <article class="edu-card">
+          <span class="year">November 2026 - Present</span>
+          <h3>Web Development Internship</h3>
+          <p>Kodbud, Tech-Driven Internship Program</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section id="skills" class="section alt">
+      <h2 class="section-title">Skills</h2>
+      <ul class="skills">
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>Flexbox</li>
+        <li>CSS Grid</li>
+        <li>JavaScript</li>
+        <li>Responsive Design</li>
+        <li>Form Validation</li>
+        <li>Git &amp; GitHub</li>
+        <li>VS Code</li>
+      </ul>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section id="projects" class="section">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects">
+
+        <!-- Replace each "#" with your live link or GitHub link -->
+        <article class="project-card">
+          <h3>Responsive Image Gallery</h3>
+          <p>A CSS Grid gallery that shows 3 columns on desktop and 1 column on mobile, with hover zoom effects.</p>
+          <p class="stack">HTML &middot; CSS Grid</p>
+          <a href="#" class="link">View project &rarr;</a>
+        </article>
+
+        <article class="project-card">
+          <h3>Blog Page</h3>
+          <p>A blog with sample posts, Google Fonts, hover effects and a full page for every article.</p>
+          <p class="stack">HTML &middot; CSS &middot; Google Fonts</p>
+          <a href="#" class="link">View project &rarr;</a>
+        </article>
+
+        <article class="project-card">
+          <h3>Search Homepage Layout</h3>
+          <p>A search homepage built with only HTML and CSS, focusing on fonts, spacing and positioning.</p>
+          <p class="stack">HTML &middot; CSS Flexbox</p>
+          <a href="#" class="link">View project &rarr;</a>
+        </article>
+
+        <article class="project-card">
+          <h3>Contact Form with Validation</h3>
+          <p>A form with live JavaScript checks for name, email, phone and message, plus clear error messages.</p>
+          <p class="stack">HTML &middot; CSS &middot; JavaScript</p>
+          <a href="#" class="link">View project &rarr;</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section id="contact" class="section alt">
+      <h2 class="section-title">Contact Me</h2>
+      <p class="contact-intro">Have a question or want to work together? Send me a message.</p>
+
+      <!-- Design only. onsubmit stops the page from reloading. -->
+      <form class="contact-form" onsubmit="event.preventDefault(); alert('Thanks! This form is for design only.');">
+        <label for="c-name">Name</label>
+        <input type="text" id="c-name" placeholder="Your name" required>
+
+        <label for="c-email">Email</label>
+        <input type="email" id="c-email" placeholder="you@example.com" required>
+
+        <label for="c-message">Message</label>
+        <textarea id="c-message" rows="5" placeholder="Write your message..." required></textarea>
+
+        <button type="submit" class="btn primary">Send Message</button>
+      </form>
+
+      <p class="contact-info">Email: your-email@example.com &nbsp;|&nbsp; LinkedIn: add your link &nbsp;|&nbsp; GitHub: add your link</p>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Vanga Harishkumargoud. Built with HTML and CSS.</p>
+  </footer>
+
+</body>
+</html>
